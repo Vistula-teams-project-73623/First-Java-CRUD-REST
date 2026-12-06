@@ -25,7 +25,12 @@ public class CustomerController {
     public CustomerController(CustomerRepository customerRepository) {
         this.customerRepository = customerRepository;
     }
-
+    @GetMapping("/statistics")
+    public java.util.Map<String, Object> statistics() {
+        return java.util.Map.of(
+                "totalCustomers", customerRepository.count(),
+                "contributorStudentId", "73238");
+    }
     // 1. Get all customers or filter by name (?name=John)
     @GetMapping("/customers")
     public ResponseEntity<List<Customer>> getAllCustomers(@RequestParam(required = false) String name) {
