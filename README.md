@@ -1,5 +1,9 @@
-# First Java CRUD REST
 
+
+# First Java CRUD REST
+## Pull Requests
+- Partner's PR in my repo: https://github.com/vistula-team-project-73238/First-Java-CRUD-REST/pull/1
+- My PR in my partner's repo: https://github.com/Vistula-teams-project-73623/First-Java-CRUD-REST/pull/1
 A Spring Boot REST API for managing customers. The REST API and any application UI should use the same customer repository.
 
 ## Requirements
